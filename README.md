@@ -7,6 +7,8 @@ Available at [arXiv](https://arxiv.org/abs/2509.17699).
 
 The script in this repository allows to find smooth twins `(r,r+1)` where both `r` and `r+1` are smooth, i.e., factor into small primes, using lattice techniques.
 
+A dataset with many of the smooth twins mentioned in the paper is available at [Zenodo](https://zenodo.org/records/18234089).
+
 # Dependencies
 
 The indicated version has been tested. 
