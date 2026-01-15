@@ -84,7 +84,7 @@ For this case `log₂(alpha_opt) = 96.32406..` and one indeed obtains a lower ra
 ```
 python3 experiment.py 200 -a 96.32406
 ```
-For `B=350` and `log₂(alpha) = 130` one can find the conjectured optimal 331-smooth twin `r=405235055486365672469126661251479125000`. This might require several runs as `nrm/gh=1.150` is rather high.
+For `B=350` and `log₂(alpha) = 130` one can find the conjectured optimal 331-smooth twin `r=405235055486365672469126661251479124999`. This might require several runs as `nrm/gh=1.150` is rather high.
 ```
 python3 experiment.py 350 -a 130
 ```
