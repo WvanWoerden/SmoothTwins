@@ -21,7 +21,12 @@ We expect the code to also work on later version.
 
 # Installation
 
-First, install G6K inside script folder.
+The following additional dependencies might be required for G6K: `libmpfr-dev`, `libgmp-dev`, `libmpc-dev` and `pkg-config`.
+On an apt-based system these can be instaled by:
+```
+sudo apt install libmpfr-dev libgmp-dev libmpc-dev pkg-config
+```
+Then, install G6K inside script folder.
 ```
 git clone https://github.com/fplll/g6k.git
 cd g6k && PYTHON=python3 ./bootstrap.sh -j 4 && cd ../
