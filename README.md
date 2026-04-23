@@ -22,7 +22,7 @@ We expect the code to also work on later version.
 # Installation
 
 The following additional dependencies might be required for G6K: `libmpfr-dev`, `libgmp-dev`, `libmpc-dev` and `pkg-config`.
-On an apt-based system these can be instaled by:
+On an apt-based system these can be installed by:
 ```
 sudo apt install libmpfr-dev libgmp-dev libmpc-dev pkg-config
 ```
